@@ -88,7 +88,7 @@ app.post("/api/productos", async (req, res) => {
   }
 });
 
-// Actualizar un producto
+// Actualizar un producto test
 app.put("/api/productos/:id", async (req, res) => {
   const { id } = req.params;
   const { nombre, descripcion, precio, stock } = req.body;
